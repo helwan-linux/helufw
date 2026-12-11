@@ -1,11 +1,12 @@
 [Desktop Entry]
 Name=HelUfw Firewall Manager
-Comment=Manage UFW firewall rules with a graphical interface
+Name[ar]=مدير جدار الحماية HelUfw
+Comment=Manage your UFW firewall with a modern, easy interface
+Comment[ar]=إدارة جدار الحماية UFW بواجهة حديثة وسهلة
 Exec=helufw
 Icon=helufw
 Terminal=false
 Type=Application
 Categories=System;Security;Settings;
 StartupNotify=true
-Keywords=Firewall;UFW;Network;Security;Linux;Helwan;
-
+Keywords=Firewall;UFW;Network;Security;Linux;Helwan;جدار;حماية;
